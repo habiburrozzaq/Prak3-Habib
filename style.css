@@ -1,0 +1,154 @@
+#wrapper{
+	width: 960px;
+	margin: auto;
+	background: #0d1117;
+	color: #c9d1d9;
+}
+header{
+	width: 960px;
+	height: 120px;
+	background-image: url('assets/header.png');
+	background-size: cover;
+	background-position: center;
+	margin: auto;
+	display: block;
+}
+nav{
+	height: 40px;
+	width: 960px;
+	float: left;
+	background: #161b22;
+	border: #30363d 1px solid;
+	overflow: auto;
+}
+nav ul {
+	list-style: none;
+	float: left;
+	margin: 0;
+	padding: 0;
+}
+nav ul li {
+	float: left;
+	padding: 5px 10px;
+	border-right: #30363d 1px solid;
+	position: relative;
+}
+nav ul li a {
+	color: #c9d1d9;
+	text-decoration: none;
+}
+nav ul li:hover {
+	background: #30363d;
+}
+nav ul li a:hover {
+	color: #ffffff;
+}
+nav ul li .submenu {
+	display: none;
+	position: absolute;
+	top: 35px;
+	left: 0;
+	width: 120px;
+	background: #21262d;
+	border: #30363d 1px solid;
+}
+nav ul li:hover .submenu {
+	display: block;
+}
+nav ul li .submenu li {
+	width: 100%;
+	border: none;
+	padding: 5px;
+}
+#wrapper article {
+	width: 620px;
+	float: left;
+	padding: 10px;
+	color: #c9d1d9;
+}
+#wrapper article #single {
+	margin: 5px;
+	border: #30363d 1px solid;
+	padding: 5px;
+	font-size: 13px;
+	float: left;
+	overflow: auto;
+	text-align: justify;
+	background: #161b22;
+}
+#wrapper article #single #t-images {
+	width: 150px;
+	height: 150px;
+	float: left;
+	margin-right: 5px;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+#wrapper article #single h2 {
+	margin: 0;
+	font-family: Tahoma;
+	font-size: 18px;
+	padding: 5px;
+	background: #1f2428;
+	border: #30363d 1px solid;
+	color: #e6edf3;
+}
+#wrapper article #single #more a {
+	float: right;
+	border: #238636 1px solid;
+	background: #2ea043;
+	padding: 2px 10px;
+	margin: 10px;
+	text-decoration: none;
+	color: #000000;
+	border-radius: 10px;
+}
+#wrapper article #single #more a:hover {
+	background: #2ea043cc;
+	color: #ffffff;
+	border: #2ea043 1px solid;
+}
+#wrapper aside {
+	width: 300px;
+	float: left;
+	padding: 10px;
+	color: #000000;
+}
+#wrapper aside .widget ul {
+	list-style: none;
+	margin-left: -30px;
+}
+#wrapper aside .widget li a {
+	text-decoration: none;
+	color: #58a6ff;
+}
+#wrapper aside .widget li a:hover {
+	text-decoration: underline;
+	color: #79c0ff;
+}
+footer{
+	width: 960px;
+	float: left;
+	background: #161b22;
+	color: #bbbbbb;
+	padding: 10px;
+	border-top: 1px solid #30363d;
+}
+footer #column{
+	width: 300px;
+	float: left;
+	margin-right: 20px;
+}
+footer #column h2{
+	margin: 0;
+	margin-bottom: 10px;
+	font-family: Tahoma;
+	font-size: 18px;
+	color: #ffffff;
+	font-weight: bold;
+}
+footer #column a{
+	color:#58a6ff;
+	text-decoration:none;
+}
